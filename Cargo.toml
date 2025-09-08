@@ -1,0 +1,14 @@
+[package]
+name = "rust_sql"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+mysql = "26.0.1"
+mlua = { version = "0.11.2", features = ["lua51","module"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "1.0.0-alpha.1"

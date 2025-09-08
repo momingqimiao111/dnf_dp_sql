@@ -136,11 +136,11 @@ mod tests {
         let first:Option<Row> = conn.query_first("select * from user_config where charac_no = 1").unwrap();
         println!("{:?}", first);
         if let Some(row) = first {
-             for colum in row.columns_ref() {
-                 println!("{}", colum.name_str().as_ref());
-                 println!("{:?}", &row[colum.name_str().as_ref()]);
-                 println!("{:?}", colum.column_type());
-             }
+            for colum in row.columns_ref() {
+                println!("{}", colum.name_str().as_ref());
+                println!("{:?}", &row[colum.name_str().as_ref()]);
+                println!("{:?}", colum.column_type());
+            }
         }
     }
 }
